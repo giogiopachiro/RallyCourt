@@ -19,7 +19,7 @@ Open the extracted `rallycourt` folder, copy its contents, and paste them into y
 
 Stop Apache, remove only `app/admin.local.hash`, and restart Apache. Open the site using localhost and set a new password from **Admin sign in**. Your booking records stay in the database.
 
-## 2. Use SQL Server Express if required by your class
+## 2. Use SQL Server Express 
 
 1. In SQL Server Management Studio (SSMS), connect with the same **Server name** and **Windows Authentication** you used in class.
 2. In SSMS, use **File → Open → File** to open `database/setup-sqlserver.sql`. Click **Execute**. This creates the separate `RallyCourt` database with sample users, venues, courts, 540 one-hour court slots, and an open-play session. The query at the end displays the slot count. Your Windows account needs permission to create the database.
